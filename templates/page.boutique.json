@@ -1,0 +1,198 @@
+{
+  "sections": {
+    "hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Boutique",
+        "heading": "Le vestiaire URGEZA.",
+        "tagline": "Pêche, terrain, quotidien. Des pièces techniques pour les heures longues dehors.",
+        "copy": "Toute la collection en un seul lieu : casquettes, couches techniques, vêtements de protection et pièces quotidiennes.",
+        "fishing_label": "Voir pêche",
+        "fishing_link": "/collections/peche",
+        "construction_label": "Voir terrain",
+        "construction_link": "/collections/construction",
+        "image_alt": "Collection complète URGEZA avec vêtements techniques pour pêche et construction"
+      }
+    },
+    "guide": {
+      "type": "urgeza-collection-guide",
+      "blocks": {
+        "peche": {
+          "type": "link",
+          "settings": {
+            "label": "Pêche",
+            "meta": "UPF 50+ / eau",
+            "link": "/collections/peche"
+          }
+        },
+        "terrain": {
+          "type": "link",
+          "settings": {
+            "label": "Terrain",
+            "meta": "twill / robuste",
+            "link": "/collections/construction"
+          }
+        },
+        "caps": {
+          "type": "link",
+          "settings": {
+            "label": "Caps",
+            "meta": "snapback / trucker",
+            "link": "/collections/all"
+          }
+        }
+      },
+      "block_order": [
+        "peche",
+        "terrain",
+        "caps"
+      ],
+      "settings": {
+        "eyebrow": "Explorer",
+        "heading": "Par univers.",
+        "copy": "Filtrez par usage : pêche sportive, travail terrain, ou quotidien."
+      }
+    },
+    "products": {
+      "type": "urgeza-products",
+      "blocks": {
+        "product_1": {
+          "type": "fallback_product",
+          "settings": {
+            "category": "Pêche",
+            "title": "Trucker cap",
+            "spec": "Mesh respirant \/ logo UR brodé",
+            "price": "Bientôt disponible",
+            "swatch": "#143B42",
+            "asset_image": "capUR.png",
+            "image_width": 1536,
+            "image_height": 1024,
+            "image_position": "left center",
+            "reveal_left": "Mesh",
+            "reveal_right": "Chill fit",
+            "link": "/collections/peche"
+          }
+        },
+        "product_2": {
+          "type": "fallback_product",
+          "settings": {
+            "category": "Fishing",
+            "title": "UPF long sleeve",
+            "spec": "UPF 50+ \/ séchage rapide",
+            "price": "Bientôt disponible",
+            "swatch": "#FFF8EF",
+            "asset_image": "tshirt.png",
+            "image_width": 1402,
+            "image_height": 1122,
+            "image_position": "center",
+            "reveal_left": "UPF 50+",
+            "reveal_right": "Soft feel",
+            "link": "/collections/peche"
+          }
+        },
+        "product_3": {
+          "type": "fallback_product",
+          "settings": {
+            "category": "Caps",
+            "title": "Vintage patch cap",
+            "spec": "4 coloris \/ patch pêche",
+            "price": "Bientôt disponible",
+            "swatch": "#8A7A61",
+            "asset_image": "capVINTAGE.png",
+            "image_width": 1178,
+            "image_height": 316,
+            "image_position": "right center",
+            "reveal_left": "Twill",
+            "reveal_right": "Saison 26\/27",
+            "link": "/collections/construction"
+          }
+        },
+        "product_4": {
+          "type": "fallback_product",
+          "settings": {
+            "category": "Outdoor",
+            "title": "Terrain layer",
+            "spec": "Couche légère \/ après-session",
+            "price": "Bientôt disponible",
+            "swatch": "#60757A",
+            "asset_image": "urgeza-products.webp",
+            "image_width": 1800,
+            "image_height": 1013,
+            "image_position": "center bottom",
+            "reveal_left": "Light",
+            "reveal_right": "Everyday",
+            "link": "/collections/all"
+          }
+        }
+      },
+      "block_order": [
+        "product_1",
+        "product_2",
+        "product_3",
+        "product_4"
+      ],
+      "settings": {
+        "eyebrow": "La collection",
+        "heading": "Technique, mais tranquille.",
+        "copy": "Une première capsule pensée pour le soleil, les embruns, les journées dehors et les moments où tu veux juste garder la même tenue.",
+        "collection": "all",
+        "products_to_show": 4,
+        "default_spec": "UPF 50+ \/ Terrain fit"
+      }
+    },
+    "features": {
+      "type": "urgeza-features",
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "title": "UPF 50+",
+            "text": "Protection solaire pensée pour les longues expositions, avec des coupes qui restent respirantes."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "title": "Ripstop",
+            "text": "Matières résistantes à l'abrasion et aux accrocs du terrain : cordage, béton, métal, poussière."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "title": "Fit utile",
+            "text": "Mobilité, maintien et superposition facile pour passer de l'eau à l'atelier sans changer de logique."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3"
+      ],
+      "settings": {
+        "eyebrow": "Technologie",
+        "heading": "Matières et specs terrain.",
+        "copy": "Les fiches produits URGEZA exploitent les metafields Shopify : usage, protection, saison, matière et fit."
+      }
+    },
+    "newsletter": {
+      "type": "urgeza-newsletter",
+      "settings": {
+        "eyebrow": "Early access",
+        "heading": "Accès anticipé aux drops URGEZA.",
+        "copy": "Recevez les lancements pêche, caps et pièces techniques de la capsule 2026-2027.",
+        "placeholder": "email@exemple.com",
+        "button_label": "S'inscrire",
+        "success_message": "Inscription confirmée."
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "guide",
+    "products",
+    "features",
+    "newsletter"
+  ]
+}

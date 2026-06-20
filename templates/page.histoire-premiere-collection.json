@@ -1,0 +1,34 @@
+{
+  "sections": {
+    "hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Histoire",
+        "heading": "La première collection",
+        "tagline": "Capsule saison 2026-2027 : casquettes, couches techniques, pièces quotidiennes.",
+        "copy": "Casquettes mesh, couches UPF 50+, vêtements techniques pensés pour le terrain et l'eau.",
+        "fishing_label": "Retour à l'histoire",
+        "fishing_link": "/pages/notre-histoire",
+        "construction_label": "Voir la collection",
+        "construction_link": "/collections/all",
+        "image_alt": "Première collection URGEZA : casquettes et vêtements techniques"
+      }
+    },
+    "content": {
+      "type": "urgeza-rich-content",
+      "settings": {
+        "content": "<h2>La première capsule</h2><p>Saison 2026-2027 : notre première collection complète. Casquettes mesh, couches UPF 50+, vêtements techniques pour le terrain et l'eau.</p><h2>Les produits phares</h2><p>Trucker cap pêche, UPF long sleeve, vintage patch cap, terrain layer. Chaque pièce a sa place dans l'univers URGEZA.</p><h2>L'objectif</h2><p>Créer des vêtements techniques qui restent faciles à porter hors service. Pas d'effet gadget, que de l'utile.</p>",
+        "show_sidebar": true,
+        "sidebar_title": "En résumé",
+        "sidebar_content": "<p>2026 : La première collection</p><p>Capsule saison 2026-2027 avec casquettes et vêtements techniques.</p>",
+        "show_cta": true,
+        "cta_label": "Voir la collection",
+        "cta_link": "/collections/all"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "content"
+  ]
+}

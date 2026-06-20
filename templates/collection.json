@@ -1,0 +1,72 @@
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": true,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "guide": {
+      "type": "urgeza-collection-guide",
+      "blocks": {
+        "peche": {
+          "type": "link",
+          "settings": {
+            "label": "Peche",
+            "meta": "UPF 50+ / eau",
+            "link": "shopify://collections/peche"
+          }
+        },
+        "terrain": {
+          "type": "link",
+          "settings": {
+            "label": "Terrain",
+            "meta": "twill / robuste",
+            "link": "shopify://collections/construction"
+          }
+        },
+        "caps": {
+          "type": "link",
+          "settings": {
+            "label": "Caps",
+            "meta": "snapback / trucker",
+            "link": "shopify://collections/all"
+          }
+        }
+      },
+      "block_order": [
+        "peche",
+        "terrain",
+        "caps"
+      ],
+      "settings": {
+        "eyebrow": "Shop URGEZA",
+        "heading": "Peche, terrain, quotidien.",
+        "copy": "Les filtres restent ceux de Shopify Search & Discovery. La structure produit est prete pour usage, protection, saison, matiere et fit."
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 12,
+        "columns_desktop": 4,
+        "image_ratio": "square",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_filtering": true,
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "padding_top": 24,
+        "padding_bottom": 56
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "guide",
+    "product-grid"
+  ]
+}

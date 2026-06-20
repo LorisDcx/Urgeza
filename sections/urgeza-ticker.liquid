@@ -1,0 +1,34 @@
+{%- assign ticker_items = section.settings.items | split: '|' -%}
+
+<section class="urgeza-ticker" aria-label="URGEZA highlights">
+  <div class="urgeza-ticker__track" aria-hidden="true">
+    {%- for repeat in (1..2) -%}
+      <div class="urgeza-ticker__group">
+        {%- for item in ticker_items -%}
+          <span class="urgeza-ticker__item">{{ item | strip | escape }}</span>
+          <span class="urgeza-ticker__item">/</span>
+        {%- endfor -%}
+      </div>
+    {%- endfor -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "URGEZA ticker",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "items",
+      "label": "Ticker items separated by |",
+      "default": "Fishing | Terrain | UPF 50+ | Snapback | Saison 2026-2027 | Pétrole | Orange doux | Chill fit"
+    }
+  ],
+  "presets": [
+    {
+      "name": "URGEZA ticker"
+    }
+  ]
+}
+{% endschema %}

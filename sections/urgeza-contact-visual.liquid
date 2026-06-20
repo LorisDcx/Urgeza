@@ -1,0 +1,137 @@
+<section class="urgeza-section urgeza-contact-visual" aria-label="{{ section.settings.heading | escape }}">
+  <div class="urgeza-container">
+    <div class="urgeza-contact-visual__grid">
+      <div class="urgeza-contact-visual__content">
+        {%- if section.settings.eyebrow != blank -%}
+          <p class="urgeza-eyebrow">{{ section.settings.eyebrow | escape }}</p>
+        {%- endif -%}
+        <h2>{{ section.settings.heading | escape }}</h2>
+        <p class="urgeza-contact-visual__copy">{{ section.settings.copy | escape }}</p>
+        
+        <div class="urgeza-contact-visual__methods">
+          {%- if section.settings.email != blank -%}
+            <a href="mailto:{{ section.settings.email }}" class="urgeza-contact-visual__method">
+              <span class="urgeza-contact-visual__method-icon">✉</span>
+              <span class="urgeza-contact-visual__method-text">{{ section.settings.email }}</span>
+            </a>
+          {%- endif -%}
+          {%- if section.settings.phone != blank -%}
+            <a href="tel:{{ section.settings.phone }}" class="urgeza-contact-visual__method">
+              <span class="urgeza-contact-visual__method-icon">📞</span>
+              <span class="urgeza-contact-visual__method-text">{{ section.settings.phone }}</span>
+            </a>
+          {%- endif -%}
+          {%- if section.settings.address != blank -%}
+            <div class="urgeza-contact-visual__method">
+              <span class="urgeza-contact-visual__method-icon">📍</span>
+              <span class="urgeza-contact-visual__method-text">{{ section.settings.address }}</span>
+            </div>
+          {%- endif -%}
+        </div>
+
+        <div class="urgeza-contact-visual__hours">
+          <span class="urgeza-contact-visual__hours-label">Réponse</span>
+          <span class="urgeza-contact-visual__hours-text">Sous 24h</span>
+        </div>
+      </div>
+
+      <div class="urgeza-contact-visual__form-wrapper">
+        {% form 'contact', class: 'urgeza-contact-visual__form' %}
+          {%- if form.posted_successfully? -%}
+            <div class="urgeza-contact-visual__success">
+              <span class="urgeza-contact-visual__success-icon">✓</span>
+              <span>{{ 'templates.contact.form.post_success' | t }}</span>
+            </div>
+          {%- endif -%}
+
+          <div class="urgeza-contact-visual__field">
+            <label for="ContactName">Nom</label>
+            <input type="text" name="contact[name]" id="ContactName" required>
+          </div>
+
+          <div class="urgeza-contact-visual__field">
+            <label for="ContactEmail">Email</label>
+            <input type="email" name="contact[email]" id="ContactEmail" required>
+          </div>
+
+          <div class="urgeza-contact-visual__field">
+            <label for="ContactSubject">Sujet</label>
+            <input type="text" name="contact[subject]" id="ContactSubject" required>
+          </div>
+
+          <div class="urgeza-contact-visual__field">
+            <label for="ContactMessage">Message</label>
+            <textarea name="contact[body]" id="ContactMessage" rows="5" required></textarea>
+          </div>
+
+          <button type="submit" class="urgeza-button">{{ section.settings.button_label | default: 'Envoyer' }}</button>
+        {% endform %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "URGEZA contact visual",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Contact"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Discutons"
+    },
+    {
+      "type": "textarea",
+      "id": "copy",
+      "label": "Copy",
+      "default": "Pour les commandes, les collaborations ou simplement dire bonjour. On répond vite."
+    },
+    {
+      "type": "header",
+      "content": "Contact methods"
+    },
+    {
+      "type": "text",
+      "id": "email",
+      "label": "Email",
+      "default": "contact@urgeza.com"
+    },
+    {
+      "type": "text",
+      "id": "phone",
+      "label": "Phone",
+      "default": "0123456789"
+    },
+    {
+      "type": "textarea",
+      "id": "address",
+      "label": "Address",
+      "default": "123 Rue de la Paix, 75001 Paris"
+    },
+    {
+      "type": "header",
+      "content": "Form"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Envoyer"
+    }
+  ],
+  "presets": [
+    {
+      "name": "URGEZA contact visual"
+    }
+  ]
+}
+{% endschema %}

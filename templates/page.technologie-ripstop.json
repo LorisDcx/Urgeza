@@ -1,0 +1,34 @@
+{
+  "sections": {
+    "hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Technologie",
+        "heading": "Ripstop",
+        "tagline": "Construction grille renforcée résistant à l'abrasion et aux déchirures.",
+        "copy": "Idéal pour cordage, béton, métal, poussière et conditions rudes. Une matière qui tient dans les situations difficiles.",
+        "fishing_label": "Retour aux technologies",
+        "fishing_link": "/pages/technologie",
+        "construction_label": "Voir la collection",
+        "construction_link": "/collections/all",
+        "image_alt": "Matière Ripstop URGEZA : construction grille renforcée"
+      }
+    },
+    "content": {
+      "type": "urgeza-rich-content",
+      "settings": {
+        "content": "<h2>La construction ripstop</h2><p>Ripstop est une technique de tissage qui crée une grille renforcée. Cette grille empêche les déchirures de se propager, rendant le tissu extrêmement résistant à l'abrasion.</p><h2>Applications terrain</h2><p>Idéal pour les situations où les vêtements sont en contact avec des matériaux abrasifs : cordage, béton, métal, poussière.</p><h2>Avantages</h2><p>Légèreté maintenue, respirabilité préservée, résistance maximale. Le meilleur compromis pour le terrain.</p>",
+        "show_sidebar": true,
+        "sidebar_title": "Spécifications",
+        "sidebar_content": "<p>Anti-déchirure</p><p>Grille renforcée</p>",
+        "show_cta": true,
+        "cta_label": "Voir les produits Ripstop",
+        "cta_link": "/collections/construction"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "content"
+  ]
+}

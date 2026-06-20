@@ -1,0 +1,96 @@
+<section class="urgeza-section urgeza-section--cream urgeza-features">
+  <div class="urgeza-container">
+    <div class="urgeza-section-header">
+      <div>
+        <p class="urgeza-eyebrow">{{ section.settings.eyebrow | escape }}</p>
+        <h2>{{ section.settings.heading | escape }}</h2>
+      </div>
+      <p>{{ section.settings.copy | escape }}</p>
+    </div>
+
+    <div class="urgeza-features__grid">
+      {%- for block in section.blocks -%}
+        <article class="urgeza-feature" {{ block.shopify_attributes }}>
+          <span class="urgeza-feature__index">{{ forloop.index | prepend: '0' }}</span>
+          <h3>{{ block.settings.title | escape }}</h3>
+          <p>{{ block.settings.text | escape }}</p>
+        </article>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "URGEZA features",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Les 3 piliers"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Protection utile. Style terrain."
+    },
+    {
+      "type": "textarea",
+      "id": "copy",
+      "label": "Copy",
+      "default": "Pas d'effet gadget : des choix de matières et de coupe faits pour tenir dehors, longtemps."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "feature",
+      "name": "Feature",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Durabilité"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": "Renforts, coutures propres et matières choisies pour les frottements, l'eau, la poussière et les journées répétées."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "URGEZA features",
+      "blocks": [
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Durabilité",
+            "text": "Renforts, coutures propres et matières choisies pour les frottements, l'eau, la poussière et les journées répétées."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Protection UV",
+            "text": "Des pièces UPF 50+ pensées pour les heures longues sous le soleil, sur l'eau comme sur les zones exposées."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "title": "Style terrain",
+            "text": "Une silhouette sobre, robuste et facile à porter hors service, sans perdre les détails techniques."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

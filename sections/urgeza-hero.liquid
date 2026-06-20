@@ -1,0 +1,125 @@
+{%- liquid
+  assign fishing_url = section.settings.fishing_link | default: '/collections/peche'
+  assign construction_url = section.settings.construction_link | default: '/collections/construction'
+-%}
+
+<section class="urgeza-hero" aria-label="{{ section.settings.heading | escape }}">
+  <div class="urgeza-hero__media">
+    <img
+      src="{{ 'urgeza-hero.webp' | asset_url }}"
+      alt="{{ section.settings.image_alt | escape }}"
+      class="urgeza-hero__image"
+      width="2200"
+      height="1238"
+      loading="eager"
+      fetchpriority="high"
+    >
+  </div>
+
+  <div class="urgeza-container urgeza-hero__content">
+    <div class="urgeza-hero__stack">
+      <div class="urgeza-hero__brandline">
+        <span class="urgeza-hero__monogram" aria-hidden="true">
+          {{ 'urgeza-ur-monogram.svg' | inline_asset_content }}
+        </span>
+        {%- if section.settings.eyebrow != blank -%}
+          <p class="urgeza-eyebrow">{{ section.settings.eyebrow | escape }}</p>
+        {%- endif -%}
+      </div>
+      <h1>
+        <span class="visually-hidden">{{ section.settings.heading | escape }}</span>
+        <span class="urgeza-hero__wordmark" aria-hidden="true">
+          {{ 'urgeza-wordmark.svg' | inline_asset_content }}
+        </span>
+      </h1>
+      <p class="urgeza-hero__tagline">{{ section.settings.tagline | escape }}</p>
+      <p class="urgeza-hero__copy">{{ section.settings.copy | escape }}</p>
+
+      <div class="urgeza-hero__actions">
+        <a class="urgeza-button" href="{{ fishing_url }}">{{ section.settings.fishing_label | escape }}</a>
+        <a class="urgeza-button urgeza-button--secondary" href="{{ construction_url }}">{{ section.settings.construction_label | escape }}</a>
+      </div>
+
+      <div class="urgeza-hero__meta" aria-label="Specifications rapides">
+        <div class="urgeza-hero__meta-item">
+          <span class="urgeza-hero__meta-label">Protection</span>
+          <span class="urgeza-hero__meta-value">UPF 50+</span>
+        </div>
+        <div class="urgeza-hero__meta-item">
+          <span class="urgeza-hero__meta-label">Saison</span>
+          <span class="urgeza-hero__meta-value">2026-2027</span>
+        </div>
+        <div class="urgeza-hero__meta-item">
+          <span class="urgeza-hero__meta-label">Terrain</span>
+          <span class="urgeza-hero__meta-value">Eau + chantier</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "URGEZA hero",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Fishing x Terrain"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "URGEZA"
+    },
+    {
+      "type": "text",
+      "id": "tagline",
+      "label": "Tagline",
+      "default": "Du soleil, de l'eau, du bois, du béton. Des pièces techniques qui restent faciles à porter."
+    },
+    {
+      "type": "textarea",
+      "id": "copy",
+      "label": "Copy",
+      "default": "Vêtements et casquettes pour les sorties pêche, les journées dehors et les moments off. Fonctionnel, robuste, mais plus détendu."
+    },
+    {
+      "type": "text",
+      "id": "fishing_label",
+      "label": "Fishing CTA label",
+      "default": "Collection pêche"
+    },
+    {
+      "type": "url",
+      "id": "fishing_link",
+      "label": "Fishing CTA link"
+    },
+    {
+      "type": "text",
+      "id": "construction_label",
+      "label": "Construction CTA label",
+      "default": "Collection terrain"
+    },
+    {
+      "type": "url",
+      "id": "construction_link",
+      "label": "Construction CTA link"
+    },
+    {
+      "type": "text",
+      "id": "image_alt",
+      "label": "Hero image alt text",
+      "default": "Pêcheur en mer et travailleur sur chantier portant des vêtements techniques URGEZA"
+    }
+  ],
+  "presets": [
+    {
+      "name": "URGEZA hero"
+    }
+  ]
+}
+{% endschema %}

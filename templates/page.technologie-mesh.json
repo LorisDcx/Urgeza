@@ -1,0 +1,34 @@
+{
+  "sections": {
+    "hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Technologie",
+        "heading": "Mesh respirant",
+        "tagline": "Aération stratégique pour la gestion de l'humidité et le séchage rapide.",
+        "copy": "Séchage rapide après les embruns et la transpiration. Confort prolongé pour les longues heures dehors.",
+        "fishing_label": "Retour aux technologies",
+        "fishing_link": "/pages/technologie",
+        "construction_label": "Voir la collection",
+        "construction_link": "/collections/all",
+        "image_alt": "Mesh respirant URGEZA : aération et séchage rapide"
+      }
+    },
+    "content": {
+      "type": "urgeza-rich-content",
+      "settings": {
+        "content": "<h2>Le mesh respirant</h2><p>Le mesh est un tissu à mailles ouvertes qui permet à l'air de circuler. Idéal pour la gestion de l'humidité et la régulation thermique.</p><h2>Séchage rapide</h2><p>Après les embruns ou la transpiration, le mesh permet un séchage rapide, évitant la sensation d'humidité inconfortable.</p><h2>Confort prolongé</h2><p>Pour les longues heures dehors, la respirabilité est essentielle pour le confort et la concentration.</p>",
+        "show_sidebar": true,
+        "sidebar_title": "Spécifications",
+        "sidebar_content": "<p>Séchage rapide</p><p>Gestion de l'humidité</p>",
+        "show_cta": true,
+        "cta_label": "Voir les produits mesh",
+        "cta_link": "/collections/peche"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "content"
+  ]
+}

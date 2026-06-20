@@ -1,0 +1,53 @@
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "footer-0": {
+          "type": "text",
+          "settings": {
+            "heading": "Collections",
+            "subtext": "<p><a href=\"/collections/peche\">Peche</a><br><a href=\"/collections/construction\">Terrain</a><br><a href=\"/collections/all\">Tout</a></p>"
+          }
+        },
+        "footer-1": {
+          "type": "text",
+          "settings": {
+            "heading": "Marque",
+            "subtext": "<p><a href=\"/pages/notre-histoire\">Notre histoire</a><br><a href=\"/pages/technologie\">Technologie</a><br><a href=\"/pages/contact\">Contact</a></p>"
+          }
+        },
+        "footer-2": {
+          "type": "text",
+          "settings": {
+            "heading": "URGEZA",
+            "subtext": "<p>Fishing x Terrain. Pieces techniques, faciles a porter, pensees pour les longues journees dehors.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "footer-0",
+        "footer-1",
+        "footer-2"
+      ],
+      "settings": {
+        "color_scheme": "scheme-4",
+        "newsletter_enable": true,
+        "newsletter_heading": "Acces anticipe aux drops",
+        "show_social": true,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
+        "payment_enable": true,
+        "show_policy": false,
+        "margin_top": 48,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

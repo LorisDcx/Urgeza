@@ -1,0 +1,106 @@
+{
+  "sections": {
+    "hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Notre histoire",
+        "heading": "L'aventure URGEZA.",
+        "tagline": "Du constat de départ à la première collection, une marque née du terrain.",
+        "copy": "URGEZA part d'un constat simple : pêcheurs et travailleurs terrain attendent la même chose de leurs vêtements. Protection, confort, robustesse.",
+        "fishing_label": "Voir la collection",
+        "fishing_link": "/collections/all",
+        "construction_label": "En savoir plus",
+        "construction_link": "#story",
+        "image_alt": "L'aventure URGEZA : de l'idée à la collection"
+      }
+    },
+    "story": {
+      "type": "urgeza-story-grid",
+      "blocks": {
+        "story_1": {
+          "type": "story",
+          "settings": {
+            "year": "2024",
+            "title": "Le constat",
+            "text": "Pêcheurs et travailleurs terrain attendent la même chose de leurs vêtements : protection, durabilité, confort.",
+            "image": "urgeza-hero.webp",
+            "image_width": 600,
+            "image_height": 400,
+            "image_alt": "Début de l'aventure URGEZA",
+            "link": "/pages/histoire-le-constat"
+          }
+        },
+        "story_2": {
+          "type": "story",
+          "settings": {
+            "year": "2025",
+            "title": "Le développement",
+            "text": "Recherche matières, direction artistique, palette pétrole, sable, orange doux pour une ambiance plus calme.",
+            "image": "urgeza-materials.webp",
+            "image_width": 600,
+            "image_height": 400,
+            "image_alt": "Développement des matières URGEZA",
+            "link": "/pages/histoire-developpement"
+          }
+        },
+        "story_3": {
+          "type": "story",
+          "settings": {
+            "year": "2026",
+            "title": "La première collection",
+            "text": "Capsule saison 2026-2027 : casquettes, couches techniques, pièces quotidiennes pour le terrain et l'eau.",
+            "image": "urgeza-products.webp",
+            "image_width": 600,
+            "image_height": 400,
+            "image_alt": "Première collection URGEZA",
+            "link": "/pages/histoire-premiere-collection"
+          }
+        }
+      },
+      "block_order": [
+        "story_1",
+        "story_2",
+        "story_3"
+      ],
+      "settings": {
+        "eyebrow": "Notre parcours",
+        "heading": "De l'idée à la réalité",
+        "copy": "Trois étapes clés pour créer une marque qui parle aux gens dehors."
+      }
+    },
+    "social": {
+      "type": "urgeza-social-proof",
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "2",
+            "label": "Univers : pêche + terrain"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "1",
+            "label": "Même exigence"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2"
+      ],
+      "settings": {
+        "eyebrow": "Double ADN",
+        "heading": "Fishing x Terrain.",
+        "copy": "Le vestiaire URGEZA mélange codes outdoor, détails workwear et matières techniques, avec une direction plus calme.",
+        "image_alt": "Pêcheurs et travailleurs portant des vêtements techniques en conditions réelles"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "story",
+    "social"
+  ]
+}

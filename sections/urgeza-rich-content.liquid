@@ -1,0 +1,89 @@
+<section class="urgeza-section urgeza-rich-content">
+  <div class="urgeza-container">
+    <div class="urgeza-rich-content__grid">
+      <div class="urgeza-rich-content__main">
+        <div class="urgeza-rich-content__body">
+          {{ section.settings.content }}
+        </div>
+      </div>
+      
+      {%- if section.settings.show_sidebar -%}
+      <div class="urgeza-rich-content__sidebar">
+        <div class="urgeza-rich-content__sidebar-inner">
+          {%- if section.settings.sidebar_title != blank -%}
+            <h3>{{ section.settings.sidebar_title | escape }}</h3>
+          {%- endif -%}
+          {%- if section.settings.sidebar_content != blank -%}
+            <div class="urgeza-rich-content__sidebar-body">
+              {{ section.settings.sidebar_content }}
+            </div>
+          {%- endif -%}
+          {%- if section.settings.show_cta -%}
+            <a href="{{ section.settings.cta_link }}" class="urgeza-button">{{ section.settings.cta_label | escape }}</a>
+          {%- endif -%}
+        </div>
+      </div>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "URGEZA rich content",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "html",
+      "id": "content",
+      "label": "Content",
+      "default": "<p>Contenu de la page...</p>"
+    },
+    {
+      "type": "header",
+      "content": "Sidebar"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_sidebar",
+      "label": "Show sidebar",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "sidebar_title",
+      "label": "Sidebar title",
+      "default": "À propos"
+    },
+    {
+      "type": "html",
+      "id": "sidebar_content",
+      "label": "Sidebar content",
+      "default": "<p>Contenu de la sidebar...</p>"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_cta",
+      "label": "Show CTA",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "cta_label",
+      "label": "CTA label",
+      "default": "En savoir plus"
+    },
+    {
+      "type": "url",
+      "id": "cta_link",
+      "label": "CTA link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "URGEZA rich content"
+    }
+  ]
+}
+{% endschema %}

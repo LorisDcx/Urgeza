@@ -1,0 +1,214 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "vendor": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title": {
+          "type": "title"
+        },
+        "caption": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.descriptors.subtitle.value }}",
+            "text_style": "subtitle"
+          }
+        },
+        "price": {
+          "type": "price"
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector"
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "description": {
+          "type": "description"
+        },
+        "materials": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Matiere & protection",
+            "icon": "leather",
+            "content": "<p>Les specs exactes du produit sont remontees dans le bloc Specs terrain : usage, protection, saison, matiere et fit.</p>",
+            "page": ""
+          }
+        },
+        "fit": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Fit & entretien",
+            "icon": "ruler",
+            "content": "<p>Coupe fonctionnelle, facile a porter au quotidien. Lavage doux recommande pour preserver les patches, les broderies et les traitements techniques.</p>",
+            "page": ""
+          }
+        },
+        "shipping": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Livraison & retours",
+            "icon": "truck",
+            "content": "<p>Livraison et retours a parametrer dans Shopify avant lancement. Le bloc reste pret pour vos conditions finales.</p>",
+            "page": ""
+          }
+        },
+        "share": {
+          "type": "share",
+          "settings": {
+            "share_label": "Partager"
+          }
+        }
+      },
+      "block_order": [
+        "vendor",
+        "title",
+        "caption",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "description",
+        "materials",
+        "fit",
+        "shipping",
+        "share"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "gallery_layout": "stacked",
+        "media_size": "large",
+        "constrain_to_viewport": true,
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 12
+      }
+    },
+    "materials_visual": {
+      "type": "urgeza-cap-focus",
+      "blocks": {
+        "swatch_1": {
+          "type": "swatch",
+          "settings": {
+            "label": "Petrole",
+            "color": "#143B42"
+          }
+        },
+        "swatch_2": {
+          "type": "swatch",
+          "settings": {
+            "label": "Sable",
+            "color": "#F4EADB"
+          }
+        },
+        "swatch_3": {
+          "type": "swatch",
+          "settings": {
+            "label": "Orange doux",
+            "color": "#D98A58"
+          }
+        },
+        "swatch_4": {
+          "type": "swatch",
+          "settings": {
+            "label": "Kaki",
+            "color": "#8A7A61"
+          }
+        }
+      },
+      "block_order": [
+        "swatch_1",
+        "swatch_2",
+        "swatch_3",
+        "swatch_4"
+      ],
+      "settings": {
+        "eyebrow": "Details techniques",
+        "heading": "Matiere, protection, tenue.",
+        "copy": "Chaque fiche produit s'appuie sur les metafields URGEZA pour afficher les infos utiles sans noyer l'achat.",
+        "button_label": "Voir la technologie",
+        "button_link": "shopify://pages/technologie",
+        "asset_image": "urgeza-materials.webp",
+        "image_width": 1800,
+        "image_height": 1013,
+        "image_alt": "Matiere technique URGEZA avec casquette, textile UPF et details de surface"
+      }
+    },
+    "product_features": {
+      "type": "urgeza-features",
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "title": "Respirant",
+            "text": "Des matieres choisies pour rester portables quand la journee chauffe."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "title": "Robuste",
+            "text": "Coutures propres, formes stables et details faits pour les gestes repetes."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "title": "Chill fit",
+            "text": "Une silhouette terrain qui passe aussi hors session, sans surcharge visuelle."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3"
+      ],
+      "settings": {
+        "eyebrow": "Usage reel",
+        "heading": "Fait pour dehors, porte partout.",
+        "copy": "Le produit doit garder l'ADN peche et work, mais avec une energie plus douce."
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "Completer le set",
+        "heading_size": "h2",
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "materials_visual",
+    "product_features",
+    "related-products"
+  ]
+}

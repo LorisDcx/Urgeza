@@ -1,0 +1,41 @@
+<section class="urgeza-section urgeza-brand">
+  <div class="urgeza-container urgeza-brand__grid">
+    <div>
+      <p class="urgeza-eyebrow">{{ section.settings.eyebrow | escape }}</p>
+      <h2>{{ section.settings.heading | escape }}</h2>
+    </div>
+    <p>{{ section.settings.copy | escape }}</p>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "URGEZA statement",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Brand statement"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Conçu pour ceux qui ne s'arrêtent pas."
+    },
+    {
+      "type": "textarea",
+      "id": "copy",
+      "label": "Copy",
+      "default": "URGEZA relie deux terrains exigeants : l'eau et le chantier. Même besoin de protection, même exigence de confort, même refus du vêtement fragile."
+    }
+  ],
+  "presets": [
+    {
+      "name": "URGEZA statement"
+    }
+  ]
+}
+{% endschema %}

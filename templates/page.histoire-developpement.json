@@ -1,0 +1,34 @@
+{
+  "sections": {
+    "hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Histoire",
+        "heading": "Le développement",
+        "tagline": "Recherche matières, direction artistique, palette pétrole, sable, orange doux.",
+        "copy": "Direction plus calme : pétrole profond, sable chaud, orange doux, kaki naturel. Des couleurs qui s'intègrent au quotidien.",
+        "fishing_label": "Retour à l'histoire",
+        "fishing_link": "/pages/notre-histoire",
+        "construction_label": "Voir la collection",
+        "construction_link": "/collections/all",
+        "image_alt": "Développement URGEZA : matières et direction artistique"
+      }
+    },
+    "content": {
+      "type": "urgeza-rich-content",
+      "settings": {
+        "content": "<h2>La recherche matières</h2><p>Une année de recherche pour trouver les matières parfaites : UPF 50+ pour la protection solaire, ripstop pour la résistance, mesh pour la respirabilité, twill stable pour la durabilité.</p><h2>Direction artistique</h2><p>Palette pétrole profond, sable chaud, orange doux, kaki naturel. Une direction plus calme qui s'éloigne du cliché outdoor agressif.</p><h2>Le design process</h2><p>Chaque détail est pensé pour l'usage réel : coupes, finitions, poches, coutures. Rien n'est laissé au hasard.</p>",
+        "show_sidebar": true,
+        "sidebar_title": "En résumé",
+        "sidebar_content": "<p>2025 : Le développement</p><p>Recherche matières et direction artistique pour une collection unique.</p>",
+        "show_cta": true,
+        "cta_label": "Voir la collection",
+        "cta_link": "/collections/all"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "content"
+  ]
+}

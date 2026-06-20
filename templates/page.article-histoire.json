@@ -1,0 +1,29 @@
+{
+  "sections": {
+    "hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Histoire",
+        "heading": "Le constat",
+        "tagline": "Pêcheurs et travailleurs terrain attendent la même chose de leurs vêtements.",
+        "copy": "Un constat simple qui a tout déclenché : deux univers différents, une même exigence.",
+        "fishing_label": "Retour à l'histoire",
+        "fishing_link": "/pages/notre-histoire",
+        "construction_label": "Voir la collection",
+        "construction_link": "/collections/all",
+        "image_alt": "Le constat URGEZA : pêcheurs et travailleurs terrain"
+      }
+    },
+    "content": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "content"
+  ]
+}

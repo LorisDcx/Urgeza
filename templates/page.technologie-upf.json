@@ -1,0 +1,34 @@
+{
+  "sections": {
+    "hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Technologie",
+        "heading": "UPF 50+",
+        "tagline": "Protection solaire certifiée pour les longues expositions.",
+        "copy": "Tissus testés selon standards australiens/néo-zélandais, bloquant 98%+ des rayons UV. La protection solaire n'est pas une option quand on passe des heures dehors.",
+        "fishing_label": "Retour aux technologies",
+        "fishing_link": "/pages/technologie",
+        "construction_label": "Voir la collection",
+        "construction_link": "/collections/all",
+        "image_alt": "Protection UPF 50+ URGEZA : tissus techniques anti-UV"
+      }
+    },
+    "content": {
+      "type": "urgeza-rich-content",
+      "settings": {
+        "content": "<h2>C'est quoi UPF 50+ ?</h2><p>UPF signifie Ultraviolet Protection Factor. UPF 50+ signifie que le tissu bloque 98%+ des rayons UV, offrant une protection solaire maximale.</p><h2>Les standards</h2><p>Nos tissus sont testés selon les standards australiens/néo-zélandais AS/NZS 4399, parmi les plus exigeants au monde.</p><h2>Pourquoi c'est important ?</h2><p>Pour les pêcheurs et travailleurs terrain qui passent des heures au soleil, la protection solaire n'est pas une option, c'est une nécessité.</p>",
+        "show_sidebar": true,
+        "sidebar_title": "Spécifications",
+        "sidebar_content": "<p>98% UV blocked</p><p>AS/NZS 4399 certified</p>",
+        "show_cta": true,
+        "cta_label": "Voir les produits UPF",
+        "cta_link": "/collections/peche"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "content"
+  ]
+}

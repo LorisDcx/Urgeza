@@ -1,0 +1,334 @@
+{%- liquid
+  assign featured_collection = section.settings.collection
+  assign has_products = false
+
+  if featured_collection != blank and featured_collection.products_count > 0
+    assign has_products = true
+  endif
+-%}
+
+<section class="urgeza-section urgeza-products">
+  <div class="urgeza-container">
+    <div class="urgeza-section-header">
+      <div>
+        <p class="urgeza-eyebrow">{{ section.settings.eyebrow | escape }}</p>
+        <h2>{{ section.settings.heading | escape }}</h2>
+      </div>
+      <p>{{ section.settings.copy | escape }}</p>
+    </div>
+
+    <div class="urgeza-products__grid">
+      {%- if has_products -%}
+        {%- for product in featured_collection.products limit: section.settings.products_to_show -%}
+          <a class="urgeza-product-card" href="{{ product.url }}">
+            <div class="urgeza-product-card__media">
+              {%- if product.featured_media -%}
+                {{
+                  product.featured_media
+                  | image_url: width: 900
+                  | image_tag:
+                    class: 'urgeza-product-card__image',
+                    loading: 'lazy',
+                    sizes: '(min-width: 990px) 25vw, 50vw',
+                    widths: '360, 540, 720, 900',
+                    alt: product.featured_media.alt
+                }}
+              {%- else -%}
+                {%- liquid
+                  assign fallback_asset = 'urgeza-products.webp'
+                  assign img_pos = 'center'
+                  if product.handle == 'urgeza-trucker-cap'
+                    assign fallback_asset = 'capUR.png'
+                    assign img_pos = 'left center'
+                  elsif product.handle == 'urgeza-upf-long-sleeve'
+                    assign fallback_asset = 'tshirt.png'
+                    assign img_pos = 'center'
+                  elsif product.handle == 'urgeza-vintage-patch-cap'
+                    assign fallback_asset = 'capVINTAGE.png'
+                    assign img_pos = 'right center'
+                  endif
+                -%}
+                <img
+                  src="{{ fallback_asset | asset_url }}"
+                  alt="{{ product.title | escape }}"
+                  class="urgeza-product-card__image urgeza-product-card__image--contain"
+                  loading="lazy"
+                  width="1200"
+                  height="900"
+                  style="object-position: {{ img_pos }};"
+                >
+              {%- endif -%}
+            </div>
+            <div class="urgeza-product-card__body">
+              <span class="urgeza-product-card__category">{{ product.type | default: product.vendor | escape }}</span>
+              <h3>{{ product.title | escape }}</h3>
+              <p class="urgeza-product-card__spec">
+                {%- if product.metafields.custom.protection != blank -%}
+                  {{ product.metafields.custom.protection.value | join: ' / ' | escape }}
+                {%- else -%}
+                  {{ section.settings.default_spec | escape }}
+                {%- endif -%}
+              </p>
+              <div class="urgeza-product-card__footer">
+                <span>{{ product.price | money }}</span>
+                {%- liquid
+                  assign swatch_bg = '#143B42'
+                  if product.handle == 'urgeza-upf-long-sleeve'
+                    assign swatch_bg = '#FFF8EF'
+                  elsif product.handle == 'urgeza-vintage-patch-cap'
+                    assign swatch_bg = '#8A7A61'
+                  elsif product.handle == 'urgeza-terrain-layer'
+                    assign swatch_bg = '#60757A'
+                  endif
+                -%}
+                <span class="urgeza-product-card__swatch" style="background: {{ swatch_bg }};" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="urgeza-product-card__reveal">
+              <span>
+                {%- if product.metafields.custom.usage != blank -%}
+                  {{ product.metafields.custom.usage.value | join: ' / ' | escape }}
+                {%- else -%}
+                  {{ 'urgeza.specs.usage_terrain' | t }}
+                {%- endif -%}
+              </span>
+              <span>
+                {%- if product.metafields.custom.saison != blank -%}
+                  {{ 'urgeza.specs.saison' | t }} {{ product.metafields.custom.saison.value | escape }}
+                {%- else -%}
+                  {{ 'urgeza.specs.saison' | t }} 26/27
+                {%- endif -%}
+              </span>
+            </div>
+          </a>
+        {%- endfor -%}
+      {%- else -%}
+        {%- for block in section.blocks -%}
+          {%- assign fallback_asset = block.settings.asset_image | default: 'urgeza-products.webp' -%}
+          {%- assign fallback_width = block.settings.image_width | default: 1200 -%}
+          {%- assign fallback_height = block.settings.image_height | default: 900 -%}
+          <a class="urgeza-product-card" href="{{ block.settings.link | default: '/collections/all' }}" {{ block.shopify_attributes }}>
+            <div class="urgeza-product-card__media">
+              <img
+                src="{{ fallback_asset | asset_url }}"
+                {% unless fallback_asset contains '.webp' %}
+                srcset="
+                  {{ fallback_asset | asset_img_url: '420x' }} 420w,
+                  {{ fallback_asset | asset_img_url: '720x' }} 720w,
+                  {{ fallback_asset | asset_img_url: '1000x' }} 1000w,
+                  {{ fallback_asset | asset_img_url: '1400x' }} 1400w
+                "
+                sizes="(min-width: 990px) 25vw, (min-width: 750px) 50vw, 100vw"
+                {% endunless %}
+                alt="{{ block.settings.title | escape }}"
+                class="urgeza-product-card__image urgeza-product-card__image--contain"
+                width="{{ fallback_width }}"
+                height="{{ fallback_height }}"
+                loading="lazy"
+                style="object-position: {{ block.settings.image_position | escape }};"
+              >
+            </div>
+            <div class="urgeza-product-card__body">
+              <span class="urgeza-product-card__category">{{ block.settings.category | escape }}</span>
+              <h3>{{ block.settings.title | escape }}</h3>
+              <p class="urgeza-product-card__spec">{{ block.settings.spec | escape }}</p>
+              <div class="urgeza-product-card__footer">
+                <span>{{ block.settings.price | escape }}</span>
+                <span class="urgeza-product-card__swatch" style="background: {{ block.settings.swatch }};" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="urgeza-product-card__reveal">
+              <span>{{ block.settings.reveal_left | escape }}</span>
+              <span>{{ block.settings.reveal_right | escape }}</span>
+            </div>
+          </a>
+        {%- endfor -%}
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "URGEZA products",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Nouveautés"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Built for water. Built for work."
+    },
+    {
+      "type": "textarea",
+      "id": "copy",
+      "label": "Copy",
+      "default": "Une première capsule pensée pour le soleil, les embruns, la poussière et les longues journées dehors."
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection"
+    },
+    {
+      "type": "range",
+      "id": "products_to_show",
+      "label": "Products to show",
+      "min": 2,
+      "max": 8,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "type": "text",
+      "id": "default_spec",
+      "label": "Default technical spec",
+      "default": "UPF 50+ / Terrain fit"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "fallback_product",
+      "name": "Fallback product",
+      "settings": [
+        {
+          "type": "text",
+          "id": "category",
+          "label": "Category",
+          "default": "Fishing"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Trucker cap"
+        },
+        {
+          "type": "text",
+          "id": "spec",
+          "label": "Spec",
+          "default": "Mesh back / quick dry"
+        },
+        {
+          "type": "text",
+          "id": "price",
+          "label": "Price",
+          "default": "Bientôt disponible"
+        },
+        {
+          "type": "color",
+          "id": "swatch",
+          "label": "Swatch",
+          "default": "#0A0A0A"
+        },
+        {
+          "type": "text",
+          "id": "asset_image",
+          "label": "Asset image filename",
+          "default": "urgeza-products.webp"
+        },
+        {
+          "type": "number",
+          "id": "image_width",
+          "label": "Image width",
+          "default": 1200
+        },
+        {
+          "type": "number",
+          "id": "image_height",
+          "label": "Image height",
+          "default": 900
+        },
+        {
+          "type": "text",
+          "id": "image_position",
+          "label": "Image position",
+          "default": "center"
+        },
+        {
+          "type": "text",
+          "id": "reveal_left",
+          "label": "Reveal left",
+          "default": "UPF 50+"
+        },
+        {
+          "type": "text",
+          "id": "reveal_right",
+          "label": "Reveal right",
+          "default": "Saison 26/27"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "URGEZA products",
+      "blocks": [
+        {
+          "type": "fallback_product",
+          "settings": {
+            "category": "Pêche",
+            "title": "Trucker cap",
+            "spec": "Mesh respirant / visière terrain",
+            "swatch": "#0A0A0A",
+            "asset_image": "capUR.png",
+            "image_width": 1536,
+            "image_height": 1024,
+            "image_position": "left center"
+          }
+        },
+        {
+          "type": "fallback_product",
+          "settings": {
+            "category": "Pêche",
+            "title": "UPF long sleeve",
+            "spec": "UPF 50+ / séchage rapide",
+            "swatch": "#F5F0EB",
+            "asset_image": "tshirt.png",
+            "image_width": 1402,
+            "image_height": 1122,
+            "image_position": "center"
+          }
+        },
+        {
+          "type": "fallback_product",
+          "settings": {
+            "category": "Construction",
+            "title": "UR snapback",
+            "spec": "Twill robuste / fit stable",
+            "swatch": "#5C5240",
+            "asset_image": "capVINTAGE.png",
+            "image_width": 1178,
+            "image_height": 316,
+            "image_position": "right center"
+          }
+        },
+        {
+          "type": "fallback_product",
+          "settings": {
+            "category": "Both",
+            "title": "Solar gaiter",
+            "spec": "Protection cou / anti-poussière",
+            "swatch": "#3A3A3A",
+            "asset_image": "urgeza-products.webp",
+            "image_width": 1800,
+            "image_height": 1013,
+            "image_position": "center bottom"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

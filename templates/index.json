@@ -1,0 +1,263 @@
+{
+  "sections": {
+    "urgeza_hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Fishing x Terrain",
+        "heading": "URGEZA",
+        "tagline": "Du soleil, de l'eau, du bois, du béton. Des pièces techniques qui restent faciles à porter.",
+        "copy": "Vêtements et casquettes pour les sorties pêche, les journées dehors et les moments off. Fonctionnel, robuste, mais plus détendu.",
+        "fishing_label": "Collection pêche",
+        "fishing_link": "/collections/peche",
+        "construction_label": "Collection terrain",
+        "construction_link": "/collections/construction",
+        "image_alt": "Pêcheur en mer et travailleur sur chantier portant des vêtements techniques URGEZA"
+      }
+    },
+    "urgeza_ticker": {
+      "type": "urgeza-ticker",
+      "settings": {
+        "items": "Fishing | Terrain | UPF 50+ | Snapback | Saison 2026-2027 | Pétrole | Orange doux | Chill fit"
+      }
+    },
+    "urgeza_products": {
+      "type": "urgeza-products",
+      "blocks": {
+        "product_1": {
+          "type": "fallback_product",
+          "settings": {
+            "category": "Pêche",
+            "title": "Trucker cap",
+            "spec": "Mesh respirant \/ logo UR brodé",
+            "price": "Bientôt disponible",
+            "swatch": "#143B42",
+            "asset_image": "capUR.png",
+            "image_width": 1536,
+            "image_height": 1024,
+            "image_position": "left center",
+            "reveal_left": "Mesh",
+            "reveal_right": "Chill fit",
+            "link": "/collections/peche"
+          }
+        },
+        "product_2": {
+          "type": "fallback_product",
+          "settings": {
+            "category": "Fishing",
+            "title": "UPF long sleeve",
+            "spec": "UPF 50+ \/ séchage rapide",
+            "price": "Bientôt disponible",
+            "swatch": "#FFF8EF",
+            "asset_image": "tshirt.png",
+            "image_width": 1402,
+            "image_height": 1122,
+            "image_position": "center",
+            "reveal_left": "UPF 50+",
+            "reveal_right": "Soft feel",
+            "link": "/collections/peche"
+          }
+        },
+        "product_3": {
+          "type": "fallback_product",
+          "settings": {
+            "category": "Caps",
+            "title": "Vintage patch cap",
+            "spec": "4 coloris \/ patch pêche",
+            "price": "Bientôt disponible",
+            "swatch": "#8A7A61",
+            "asset_image": "capVINTAGE.png",
+            "image_width": 1178,
+            "image_height": 316,
+            "image_position": "right center",
+            "reveal_left": "Twill",
+            "reveal_right": "Saison 26\/27",
+            "link": "/collections/construction"
+          }
+        },
+        "product_4": {
+          "type": "fallback_product",
+          "settings": {
+            "category": "Outdoor",
+            "title": "Terrain layer",
+            "spec": "Couche légère \/ après-session",
+            "price": "Bientôt disponible",
+            "swatch": "#60757A",
+            "asset_image": "urgeza-products.webp",
+            "image_width": 1800,
+            "image_height": 1013,
+            "image_position": "center bottom",
+            "reveal_left": "Light",
+            "reveal_right": "Everyday",
+            "link": "/collections/all"
+          }
+        }
+      },
+      "block_order": [
+        "product_1",
+        "product_2",
+        "product_3",
+        "product_4"
+      ],
+      "settings": {
+        "eyebrow": "Nouveautés",
+        "heading": "Technique, mais tranquille.",
+        "copy": "Une première capsule pensée pour le soleil, les embruns, les journées dehors et les moments où tu veux juste garder la même tenue.",
+        "collection": "all",
+        "products_to_show": 4,
+        "default_spec": "UPF 50+ \/ Terrain fit"
+      }
+    },
+    "urgeza_statement": {
+      "type": "urgeza-brand-statement",
+      "settings": {
+        "eyebrow": "Brand statement",
+        "heading": "Conçu pour dehors, sans en faire trop.",
+        "copy": "URGEZA garde l'ADN pêche et terrain, mais dans une approche plus posée : protection, confort, matières propres et couleurs faciles à porter."
+      }
+    },
+    "urgeza_features": {
+      "type": "urgeza-features",
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "title": "Durabilité",
+            "text": "Renforts, coutures propres et matières choisies pour les frottements, l'eau, la poussière et les journées répétées."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "title": "Protection UV",
+            "text": "Des pièces UPF 50+ pensées pour les heures longues sous le soleil, sur l'eau comme sur les zones exposées."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "title": "Style terrain",
+            "text": "Une silhouette sobre, robuste et facile à porter hors service, sans perdre les détails techniques."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3"
+      ],
+      "settings": {
+        "eyebrow": "Les 3 piliers",
+        "heading": "Protection utile. Style plus calme.",
+        "copy": "Pas d'effet gadget : des matières faites pour tenir dehors, avec une silhouette plus clean, plus quotidienne."
+      }
+    },
+    "urgeza_caps": {
+      "type": "urgeza-cap-focus",
+      "blocks": {
+        "swatch_1": {
+          "type": "swatch",
+          "settings": {
+            "label": "Black",
+            "color": "#0A0A0A",
+            "image": "capUR.png",
+            "image_alt": "Casquette URGEZA noire"
+          }
+        },
+        "swatch_2": {
+          "type": "swatch",
+          "settings": {
+            "label": "Navy \/ White",
+            "color": "#18243A",
+            "image": "capVINTAGE.png",
+            "image_alt": "Casquette URGEZA navy blanc"
+          }
+        },
+        "swatch_3": {
+          "type": "swatch",
+          "settings": {
+            "label": "Steel Grey",
+            "color": "#6E6E6E",
+            "image": "capUR.png",
+            "image_alt": "Casquette URGEZA gris acier"
+          }
+        },
+        "swatch_4": {
+          "type": "swatch",
+          "settings": {
+            "label": "Field Khaki",
+            "color": "#5C5240",
+            "image": "capVINTAGE.png",
+            "image_alt": "Casquette URGEZA kaki"
+          }
+        }
+      },
+      "block_order": [
+        "swatch_1",
+        "swatch_2",
+        "swatch_3",
+        "swatch_4"
+      ],
+      "settings": {
+        "eyebrow": "Capsule casquettes",
+        "heading": "4 coloris. Mood plus doux.",
+        "copy": "Trucker pêche, patch vintage, mesh respirant et palette pétrole, crème, gris, kaki pour la saison 2026-2027.",
+        "button_label": "Voir les casquettes",
+        "button_link": "/collections/all",
+        "asset_image": "capVINTAGE.png",
+        "image_width": 1178,
+        "image_height": 316,
+        "image_alt": "Casquettes techniques URGEZA en noir, navy blanc, gris et kaki"
+      }
+    },
+    "urgeza_social": {
+      "type": "urgeza-social-proof",
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "value": "50+",
+            "label": "Protection UV visée"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "value": "2x",
+            "label": "Usages : pêche + work"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2"
+      ],
+      "settings": {
+        "eyebrow": "Terrain réel",
+        "heading": "Sortie tôt. Retour tard.",
+        "copy": "Les pièces URGEZA sont pensées pour bouger entre pêche, route, atelier et fin de journée, avec une énergie plus détendue.",
+        "image_alt": "Pêcheurs et travailleurs portant des vêtements techniques en conditions réelles"
+      }
+    },
+    "urgeza_newsletter": {
+      "type": "urgeza-newsletter",
+      "settings": {
+        "eyebrow": "Early access",
+        "heading": "Accès anticipé aux drops URGEZA.",
+        "copy": "Recevez les lancements pêche, caps et pièces techniques de la capsule 2026-2027.",
+        "placeholder": "email@exemple.com",
+        "button_label": "S'inscrire",
+        "success_message": "Inscription confirmée."
+      }
+    }
+  },
+  "order": [
+    "urgeza_hero",
+    "urgeza_ticker",
+    "urgeza_products",
+    "urgeza_statement",
+    "urgeza_features",
+    "urgeza_caps",
+    "urgeza_social",
+    "urgeza_newsletter"
+  ]
+}

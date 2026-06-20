@@ -1,0 +1,90 @@
+<div class="urgeza-mega-menu" data-menu-id="{{ section.id }}">
+  <div class="urgeza-mega-menu__inner">
+    {%- for block in section.blocks -%}
+      <div class="urgeza-mega-menu__column" {{ block.shopify_attributes }}>
+        {%- if block.settings.image != blank -%}
+          <div class="urgeza-mega-menu__media">
+            <img
+              src="{{ block.settings.image | asset_url }}"
+              alt="{{ block.settings.image_alt | default: block.settings.title | escape }}"
+              class="urgeza-mega-menu__image"
+              width="{{ block.settings.image_width | default: 400 }}"
+              height="{{ block.settings.image_height | default: 300 }}"
+              loading="lazy"
+            >
+          </div>
+        {%- endif -%}
+        {%- if block.settings.title != blank -%}
+          <h4>{{ block.settings.title | escape }}</h4>
+        {%- endif -%}
+        {%- if block.settings.links != blank -%}
+          <div class="urgeza-mega-menu__links">
+            {%- assign links = block.settings.links | split: ',' -%}
+            {%- for link in links -%}
+              {%- assign link_parts = link | split: '|' -%}
+              <a href="{{ link_parts[1] | default: '#' }}" class="urgeza-mega-menu__link">{{ link_parts[0] | escape }}</a>
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+      </div>
+    {%- endfor -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "URGEZA mega menu",
+  "tag": "div",
+  "class": "urgeza-mega-menu-wrapper",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "column",
+      "name": "Menu column",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Column title",
+          "default": "Collections"
+        },
+        {
+          "type": "text",
+          "id": "image",
+          "label": "Image filename",
+          "default": "urgeza-products.webp"
+        },
+        {
+          "type": "number",
+          "id": "image_width",
+          "label": "Image width",
+          "default": 400
+        },
+        {
+          "type": "number",
+          "id": "image_height",
+          "label": "Image height",
+          "default": 300
+        },
+        {
+          "type": "text",
+          "id": "image_alt",
+          "label": "Image alt text",
+          "default": "Collection image"
+        },
+        {
+          "type": "textarea",
+          "id": "links",
+          "label": "Links (format: Label|URL, one per line)",
+          "default": "Pêche|/collections/peche\nTerrain|/collections/construction\nTous|/collections/all"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "URGEZA mega menu"
+    }
+  ]
+}
+{% endschema %}

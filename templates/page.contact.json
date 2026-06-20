@@ -1,0 +1,19 @@
+{
+  "sections": {
+    "contact": {
+      "type": "urgeza-contact-visual",
+      "settings": {
+        "eyebrow": "Contact",
+        "heading": "Discutons.",
+        "copy": "Pour les commandes, les collaborations ou simplement dire bonjour. On répond vite.",
+        "email": "contact@urgeza.com",
+        "phone": "",
+        "address": "",
+        "button_label": "Envoyer"
+      }
+    }
+  },
+  "order": [
+    "contact"
+  ]
+}

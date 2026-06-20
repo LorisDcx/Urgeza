@@ -1,0 +1,34 @@
+{
+  "sections": {
+    "hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Technologie",
+        "heading": "Twill stable",
+        "tagline": "Tissu stable qui ne se déforme pas, idéal pour les lavages répétés.",
+        "copy": "Forme stable après de nombreux lavages et usage intensif. Une matière qui garde son aspect dans le temps.",
+        "fishing_label": "Retour aux technologies",
+        "fishing_link": "/pages/technologie",
+        "construction_label": "Voir la collection",
+        "construction_link": "/collections/all",
+        "image_alt": "Twill stable URGEZA : tissu stable et durable"
+      }
+    },
+    "content": {
+      "type": "urgeza-rich-content",
+      "settings": {
+        "content": "<h2>Le twill stable</h2><p>Le twill est un tissu à armure croisée qui offre une excellente stabilité dimensionnelle. Il ne se déforme pas après les lavages répétés.</p><h2>Durabilité</h2><p>Pour les vêtements qui sont portés et lavés souvent, la stabilité de forme est essentielle pour un aspect professionnel constant.</p><h2>Usage intensif</h2><p>Conçu pour les travailleurs terrain qui utilisent leurs vêtements quotidiennement. Le twill stable garantit longévité.</p>",
+        "show_sidebar": true,
+        "sidebar_title": "Spécifications",
+        "sidebar_content": "<p>Forme stable</p><p>Lavages répétés</p>",
+        "show_cta": true,
+        "cta_label": "Voir les produits twill",
+        "cta_link": "/collections/construction"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "content"
+  ]
+}

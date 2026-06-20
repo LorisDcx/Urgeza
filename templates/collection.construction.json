@@ -1,0 +1,124 @@
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": true,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Collection Terrain",
+        "heading": "Sur le chantier, toute la journée.",
+        "tagline": "Robustesse, protection, coupe pensée pour le travail. Des pièces qui tiennent dans la poussière, le béton et les conditions rudes.",
+        "copy": "Casquettes snapback, couches techniques, vêtements renforcés pensés pour les travailleurs terrain et les journées de construction.",
+        "fishing_label": "Voir pêche",
+        "fishing_link": "/collections/peche",
+        "construction_label": "Voir les produits",
+        "construction_link": "#product-grid",
+        "image_alt": "Travailleur sur chantier portant des vêtements techniques URGEZA robustes"
+      }
+    },
+    "guide": {
+      "type": "urgeza-collection-guide",
+      "blocks": {
+        "peche": {
+          "type": "link",
+          "settings": {
+            "label": "Pêche",
+            "meta": "UPF 50+ / eau",
+            "link": "/collections/peche"
+          }
+        },
+        "terrain": {
+          "type": "link",
+          "settings": {
+            "label": "Terrain",
+            "meta": "twill / robuste",
+            "link": "/collections/construction"
+          }
+        },
+        "caps": {
+          "type": "link",
+          "settings": {
+            "label": "Caps",
+            "meta": "snapback / trucker",
+            "link": "/collections/all"
+          }
+        }
+      },
+      "block_order": [
+        "peche",
+        "terrain",
+        "caps"
+      ],
+      "settings": {
+        "eyebrow": "Explorer",
+        "heading": "Par univers.",
+        "copy": "Filtrez par usage : pêche sportive, travail terrain, ou quotidien."
+      }
+    },
+    "features": {
+      "type": "urgeza-features",
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "title": "Ripstop",
+            "text": "Matières résistantes à l'abrasion et aux accrocs : cordage, béton, métal, poussière."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "title": "Renforts",
+            "text": "Zones renforcées aux coudes, épaules et poignets pour les zones d'usure intensives."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "title": "Fit travail",
+            "text": "Coupes pensées pour bouger, porter des charges et travailler sans restriction."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3"
+      ],
+      "settings": {
+        "eyebrow": "Spécifications terrain",
+        "heading": "Conçu pour le travail.",
+        "copy": "Chaque détail est pensé pour les conditions réelles de chantier et de travail extérieur."
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 12,
+        "columns_desktop": 4,
+        "image_ratio": "square",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_filtering": true,
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "padding_top": 24,
+        "padding_bottom": 56
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "hero",
+    "guide",
+    "features",
+    "product-grid"
+  ]
+}

@@ -1,0 +1,164 @@
+<section class="urgeza-section urgeza-story-grid" aria-label="{{ section.settings.heading | escape }}">
+  <div class="urgeza-container">
+    <div class="urgeza-section-header">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}
+          <p class="urgeza-eyebrow">{{ section.settings.eyebrow | escape }}</p>
+        {%- endif -%}
+        <h2>{{ section.settings.heading | escape }}</h2>
+      </div>
+      <p>{{ section.settings.copy | escape }}</p>
+    </div>
+
+    <div class="urgeza-story-grid__grid">
+      {%- for block in section.blocks -%}
+        <a href="{{ block.settings.link | default: '#' }}" class="urgeza-story-card" {{ block.shopify_attributes }}>
+          {%- if block.settings.image != blank -%}
+            <div class="urgeza-story-card__media">
+              <img
+                src="{{ block.settings.image | asset_url }}"
+                alt="{{ block.settings.image_alt | default: block.settings.title | escape }}"
+                class="urgeza-story-card__image"
+                width="{{ block.settings.image_width | default: 600 }}"
+                height="{{ block.settings.image_height | default: 400 }}"
+                loading="lazy"
+              >
+            </div>
+          {%- endif -%}
+          <div class="urgeza-story-card__content">
+            <span class="urgeza-story-card__year">{{ block.settings.year | escape }}</span>
+            <h3>{{ block.settings.title | escape }}</h3>
+            <p>{{ block.settings.text | escape }}</p>
+            <span class="urgeza-story-card__cta">Lire l'histoire →</span>
+          </div>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "URGEZA story grid",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Notre histoire"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "L'aventure URGEZA"
+    },
+    {
+      "type": "textarea",
+      "id": "copy",
+      "label": "Copy",
+      "default": "Du constat de départ à la première collection, une marque née du terrain et de l'eau."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "name": "Story card",
+      "settings": [
+        {
+          "type": "text",
+          "id": "year",
+          "label": "Year",
+          "default": "2024"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Le constat"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": "Pêcheurs et travailleurs terrain attendent la même chose de leurs vêtements."
+        },
+        {
+          "type": "text",
+          "id": "image",
+          "label": "Image filename",
+          "default": "urgeza-hero.webp"
+        },
+        {
+          "type": "number",
+          "id": "image_width",
+          "label": "Image width",
+          "default": 600
+        },
+        {
+          "type": "number",
+          "id": "image_height",
+          "label": "Image height",
+          "default": 400
+        },
+        {
+          "type": "text",
+          "id": "image_alt",
+          "label": "Image alt text",
+          "default": "Image story URGEZA"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link to article"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "URGEZA story grid",
+      "blocks": [
+        {
+          "type": "story",
+          "settings": {
+            "year": "2024",
+            "title": "L'idée",
+            "text": "Un constat simple : les mêmes exigences pour des univers différents.",
+            "image": "urgeza-hero.webp",
+            "image_width": 600,
+            "image_height": 400,
+            "image_alt": "Début de l'aventure URGEZA"
+          }
+        },
+        {
+          "type": "story",
+          "settings": {
+            "year": "2025",
+            "title": "Le développement",
+            "text": "Recherche matières, direction artistique, palette pétrole et sable.",
+            "image": "urgeza-materials.webp",
+            "image_width": 600,
+            "image_height": 400,
+            "image_alt": "Développement des matières URGEZA"
+          }
+        },
+        {
+          "type": "story",
+          "settings": {
+            "year": "2026",
+            "title": "La première collection",
+            "text": "Capsule saison 2026-2027 : casquettes, couches techniques, pièces quotidiennes.",
+            "image": "urgeza-products.webp",
+            "image_width": 600,
+            "image_height": 400,
+            "image_alt": "Première collection URGEZA"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

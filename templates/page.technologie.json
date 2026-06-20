@@ -1,0 +1,137 @@
+{
+  "sections": {
+    "hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Technologie",
+        "heading": "Matières de pointe.",
+        "tagline": "Protection, performance, durabilité. Des pièces techniques pensées pour les conditions réelles.",
+        "copy": "Chaque détail compte : UPF 50+, ripstop, mesh respirant, twill stable. Les fiches produits URGEZA exploitent les metafields Shopify pour afficher usage, protection, saison, matière et fit.",
+        "fishing_label": "Voir la collection",
+        "fishing_link": "/collections/all",
+        "construction_label": "En savoir plus",
+        "construction_link": "#tech",
+        "image_alt": "Matières techniques URGEZA : UPF 50+, ripstop, mesh respirant"
+      }
+    },
+    "tech": {
+      "type": "urgeza-tech-cards",
+      "blocks": {
+        "tech_1": {
+          "type": "tech",
+          "settings": {
+            "icon": "☀",
+            "title": "UPF 50+",
+            "text": "Protection solaire certifiée selon standards australiens/néo-zélandais pour les longues expositions.",
+            "spec": "98% UV blocked",
+            "link": "/pages/technologie-upf"
+          }
+        },
+        "tech_2": {
+          "type": "tech",
+          "settings": {
+            "icon": "🛡",
+            "title": "Ripstop",
+            "text": "Construction grille renforcée résistant à l'abrasion et aux déchirures du terrain.",
+            "spec": "Anti-déchirure",
+            "link": "/pages/technologie-ripstop"
+          }
+        },
+        "tech_3": {
+          "type": "tech",
+          "settings": {
+            "icon": "💨",
+            "title": "Mesh respirant",
+            "text": "Aération stratégique pour la gestion de l'humidité et séchage rapide après les embruns.",
+            "spec": "Séchage rapide",
+            "link": "/pages/technologie-mesh"
+          }
+        },
+        "tech_4": {
+          "type": "tech",
+          "settings": {
+            "icon": "🧵",
+            "title": "Twill stable",
+            "text": "Tissu stable qui ne se déforme pas, idéal pour les lavages répétés et l'usage intensif.",
+            "spec": "Forme stable",
+            "link": "/pages/technologie-twill"
+          }
+        }
+      },
+      "block_order": [
+        "tech_1",
+        "tech_2",
+        "tech_3",
+        "tech_4"
+      ],
+      "settings": {
+        "eyebrow": "Nos technologies",
+        "heading": "Conçu pour durer.",
+        "copy": "Chaque technologie est choisie pour son utilité réelle sur le terrain, pas pour le marketing."
+      }
+    },
+    "materials": {
+      "type": "urgeza-cap-focus",
+      "blocks": {
+        "swatch_1": {
+          "type": "swatch",
+          "settings": {
+            "label": "Petrole",
+            "color": "#143B42",
+            "image": "capUR.png",
+            "image_alt": "Casquette URGEZA pétrole"
+          }
+        },
+        "swatch_2": {
+          "type": "swatch",
+          "settings": {
+            "label": "Sable",
+            "color": "#F4EADB",
+            "image": "capVINTAGE.png",
+            "image_alt": "Casquette URGEZA sable"
+          }
+        },
+        "swatch_3": {
+          "type": "swatch",
+          "settings": {
+            "label": "Orange doux",
+            "color": "#D98A58",
+            "image": "capUR.png",
+            "image_alt": "Casquette URGEZA orange doux"
+          }
+        },
+        "swatch_4": {
+          "type": "swatch",
+          "settings": {
+            "label": "Kaki",
+            "color": "#8A7A61",
+            "image": "capVINTAGE.png",
+            "image_alt": "Casquette URGEZA kaki"
+          }
+        }
+      },
+      "block_order": [
+        "swatch_1",
+        "swatch_2",
+        "swatch_3",
+        "swatch_4"
+      ],
+      "settings": {
+        "eyebrow": "Palette",
+        "heading": "Couleurs saison 2026-2027.",
+        "copy": "Direction plus calme : pétrole profond, sable chaud, orange doux, kaki naturel. Des couleurs qui s'intègrent au quotidien.",
+        "button_label": "Voir la collection",
+        "button_link": "/collections/all",
+        "asset_image": "urgeza-materials.webp",
+        "image_width": 1800,
+        "image_height": 1013,
+        "image_alt": "Palette de couleurs URGEZA saison 2026-2027 avec échantillons de matières"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "tech",
+    "materials"
+  ]
+}

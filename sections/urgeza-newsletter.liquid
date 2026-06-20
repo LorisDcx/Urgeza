@@ -1,0 +1,89 @@
+<section class="urgeza-section urgeza-newsletter">
+  <div class="urgeza-container">
+    <div class="urgeza-newsletter__inner">
+      <div>
+        <p class="urgeza-eyebrow">{{ section.settings.eyebrow | escape }}</p>
+        <h2>{{ section.settings.heading | escape }}</h2>
+        <p>{{ section.settings.copy | escape }}</p>
+      </div>
+
+      {%- form 'customer', class: 'urgeza-newsletter__form' -%}
+        <input type="hidden" name="contact[tags]" value="newsletter">
+        <div class="urgeza-newsletter__field">
+          <input
+            id="NewsletterForm--{{ section.id }}"
+            type="email"
+            name="contact[email]"
+            value="{{ form.email }}"
+            aria-required="true"
+            autocorrect="off"
+            autocapitalize="off"
+            autocomplete="email"
+            placeholder="{{ section.settings.placeholder | escape }}"
+            required
+          >
+          <button class="urgeza-button" type="submit" name="commit">
+            {{ section.settings.button_label | escape }}
+          </button>
+        </div>
+
+        {%- if form.errors -%}
+          <p class="urgeza-newsletter__message" tabindex="-1">{{ form.errors.translated_fields.email | capitalize }} {{ form.errors.messages.email }}</p>
+        {%- endif -%}
+        {%- if form.posted_successfully? -%}
+          <p class="urgeza-newsletter__message" tabindex="-1">{{ section.settings.success_message | escape }}</p>
+        {%- endif -%}
+      {%- endform -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "URGEZA newsletter",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Early access"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Accès anticipé aux drops URGEZA."
+    },
+    {
+      "type": "textarea",
+      "id": "copy",
+      "label": "Copy",
+      "default": "Recevez les lancements pêche, construction et les disponibilités de la capsule 2026-2027."
+    },
+    {
+      "type": "text",
+      "id": "placeholder",
+      "label": "Email placeholder",
+      "default": "email@exemple.com"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "S'inscrire"
+    },
+    {
+      "type": "text",
+      "id": "success_message",
+      "label": "Success message",
+      "default": "Inscription confirmée."
+    }
+  ],
+  "presets": [
+    {
+      "name": "URGEZA newsletter"
+    }
+  ]
+}
+{% endschema %}

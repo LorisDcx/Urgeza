@@ -1,0 +1,214 @@
+{%- assign caps_url = section.settings.button_link | default: '/collections/all' -%}
+{%- assign cap_asset = section.settings.asset_image | default: 'capVINTAGE.png' -%}
+{%- assign cap_width = section.settings.image_width | default: 1178 -%}
+{%- assign cap_height = section.settings.image_height | default: 316 -%}
+
+<section class="urgeza-section urgeza-cap-focus" data-section-id="{{ section.id }}">
+  <div class="urgeza-container urgeza-cap-focus__grid">
+    <div class="urgeza-cap-focus__copy">
+      <p class="urgeza-eyebrow">{{ section.settings.eyebrow | escape }}</p>
+      <h2>{{ section.settings.heading | escape }}</h2>
+      <p>{{ section.settings.copy | escape }}</p>
+
+      <div class="urgeza-swatches" aria-label="Coloris disponibles">
+        {%- for block in section.blocks -%}
+          <button 
+            class="urgeza-swatch{% if forloop.first %} urgeza-swatch--active{% endif %}" 
+            {{ block.shopify_attributes }}
+            data-image="{{ block.settings.image | asset_url }}"
+            data-alt="{{ block.settings.image_alt | default: block.settings.label | escape }}"
+            aria-label="{{ block.settings.label | escape }}"
+          >
+            <span class="urgeza-swatch__chip" style="background: {{ block.settings.color }};" aria-hidden="true"></span>
+            <span>{{ block.settings.label | escape }}</span>
+          </button>
+        {%- endfor -%}
+      </div>
+
+      <a class="urgeza-button" href="{{ caps_url }}">{{ section.settings.button_label | escape }}</a>
+    </div>
+
+    <div class="urgeza-cap-focus__media">
+      <img
+        src="{{ cap_asset | asset_url }}"
+        {% unless cap_asset contains '.webp' %}
+        srcset="
+          {{ cap_asset | asset_img_url: '640x' }} 640w,
+          {{ cap_asset | asset_img_url: '960x' }} 960w,
+          {{ cap_asset | asset_img_url: '1400x' }} 1400w,
+          {{ cap_asset | asset_img_url: '1800x' }} 1800w
+        "
+        sizes="(min-width: 990px) 52vw, 100vw"
+        {% endunless %}
+        alt="{{ section.settings.image_alt | escape }}"
+        class="urgeza-cap-focus__image"
+        id="urgeza-cap-image-{{ section.id }}"
+        width="{{ cap_width }}"
+        height="{{ cap_height }}"
+        loading="lazy"
+      >
+    </div>
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const section = document.querySelector('[data-section-id="{{ section.id }}"]');
+  if (!section) return;
+  
+  const swatches = section.querySelectorAll('.urgeza-swatch');
+  const image = section.querySelector('#urgeza-cap-image-{{ section.id }}');
+  
+  swatches.forEach(swatch => {
+    swatch.addEventListener('click', function() {
+      const newImageSrc = this.getAttribute('data-image');
+      const newImageAlt = this.getAttribute('data-alt');
+      
+      if (newImageSrc && image) {
+        image.src = newImageSrc;
+        image.alt = newImageAlt || image.alt;
+      }
+      
+      swatches.forEach(s => s.classList.remove('urgeza-swatch--active'));
+      this.classList.add('urgeza-swatch--active');
+    });
+  });
+});
+</script>
+
+{% schema %}
+{
+  "name": "URGEZA cap focus",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Capsule casquettes"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "4 coloris. Même exigence."
+    },
+    {
+      "type": "textarea",
+      "id": "copy",
+      "label": "Copy",
+      "default": "Trucker pêche et snapback work : mesh respirant, patch frontal sobre, couronne stable et palette terrain pour la saison 2026-2027."
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Button label",
+      "default": "Voir les casquettes"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Button link"
+    },
+    {
+      "type": "text",
+      "id": "asset_image",
+      "label": "Asset image filename",
+      "default": "capVINTAGE.png"
+    },
+    {
+      "type": "number",
+      "id": "image_width",
+      "label": "Image width",
+      "default": 1178
+    },
+    {
+      "type": "number",
+      "id": "image_height",
+      "label": "Image height",
+      "default": 316
+    },
+    {
+      "type": "text",
+      "id": "image_alt",
+      "label": "Image alt text",
+      "default": "Casquettes techniques URGEZA en noir, navy blanc, gris et kaki"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "swatch",
+      "name": "Swatch",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label",
+          "default": "Black"
+        },
+        {
+          "type": "color",
+          "id": "color",
+          "label": "Color",
+          "default": "#0A0A0A"
+        },
+        {
+          "type": "text",
+          "id": "image",
+          "label": "Image filename",
+          "default": "capVINTAGE.png"
+        },
+        {
+          "type": "text",
+          "id": "image_alt",
+          "label": "Image alt text",
+          "default": "Casquette URGEZA"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "URGEZA cap focus",
+      "blocks": [
+        {
+          "type": "swatch",
+          "settings": {
+            "label": "Black",
+            "color": "#0A0A0A",
+            "image": "capUR.png",
+            "image_alt": "Casquette URGEZA noire"
+          }
+        },
+        {
+          "type": "swatch",
+          "settings": {
+            "label": "Navy / White",
+            "color": "#18243A",
+            "image": "capVINTAGE.png",
+            "image_alt": "Casquette URGEZA navy blanc"
+          }
+        },
+        {
+          "type": "swatch",
+          "settings": {
+            "label": "Steel Grey",
+            "color": "#6E6E6E",
+            "image": "capUR.png",
+            "image_alt": "Casquette URGEZA gris acier"
+          }
+        },
+        {
+          "type": "swatch",
+          "settings": {
+            "label": "Field Khaki",
+            "color": "#5C5240",
+            "image": "capVINTAGE.png",
+            "image_alt": "Casquette URGEZA kaki"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

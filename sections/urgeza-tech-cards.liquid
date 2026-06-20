@@ -1,0 +1,137 @@
+<section class="urgeza-section urgeza-tech-cards" aria-label="{{ section.settings.heading | escape }}">
+  <div class="urgeza-container">
+    <div class="urgeza-section-header">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}
+          <p class="urgeza-eyebrow">{{ section.settings.eyebrow | escape }}</p>
+        {%- endif -%}
+        <h2>{{ section.settings.heading | escape }}</h2>
+      </div>
+      <p>{{ section.settings.copy | escape }}</p>
+    </div>
+
+    <div class="urgeza-tech-cards__grid">
+      {%- for block in section.blocks -%}
+        <a href="{{ block.settings.link | default: '#' }}" class="urgeza-tech-card" {{ block.shopify_attributes }}>
+          <div class="urgeza-tech-card__icon">
+            <span class="urgeza-tech-card__icon-text">{{ block.settings.icon | default: "★" | escape }}</span>
+          </div>
+          <h3>{{ block.settings.title | escape }}</h3>
+          <p>{{ block.settings.text | escape }}</p>
+          {%- if block.settings.spec != blank -%}
+            <div class="urgeza-tech-card__spec">{{ block.settings.spec | escape }}</div>
+          {%- endif -%}
+          <span class="urgeza-tech-card__cta">En savoir plus →</span>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "URGEZA tech cards",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Technologie"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Matières de pointe"
+    },
+    {
+      "type": "textarea",
+      "id": "copy",
+      "label": "Copy",
+      "default": "Chaque technologie est choisie pour son utilité réelle sur le terrain."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "tech",
+      "name": "Tech card",
+      "settings": [
+        {
+          "type": "text",
+          "id": "icon",
+          "label": "Icon",
+          "default": "★"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "UPF 50+"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": "Protection solaire certifiée pour les longues expositions."
+        },
+        {
+          "type": "text",
+          "id": "spec",
+          "label": "Spec",
+          "default": "98% UV blocked"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link to page"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "URGEZA tech cards",
+      "blocks": [
+        {
+          "type": "tech",
+          "settings": {
+            "icon": "☀",
+            "title": "UPF 50+",
+            "text": "Protection solaire certifiée selon standards australiens/néo-zélandais.",
+            "spec": "98% UV blocked"
+          }
+        },
+        {
+          "type": "tech",
+          "settings": {
+            "icon": "🛡",
+            "title": "Ripstop",
+            "text": "Construction grille renforcée résistant à l'abrasion et aux déchirures.",
+            "spec": "Anti-déchirure"
+          }
+        },
+        {
+          "type": "tech",
+          "settings": {
+            "icon": "💨",
+            "title": "Mesh respirant",
+            "text": "Aération stratégique pour la gestion de l'humidité et le séchage rapide.",
+            "spec": "Séchage rapide"
+          }
+        },
+        {
+          "type": "tech",
+          "settings": {
+            "icon": "🧵",
+            "title": "Twill stable",
+            "text": "Tissu stable qui ne se déforme pas, idéal pour les lavages répétés.",
+            "spec": "Forme stable"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

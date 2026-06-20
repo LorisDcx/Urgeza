@@ -1,0 +1,19 @@
+mutation {
+  productCreate(input: {
+    title: "URGEZA Trucker Cap Pêche",
+    productType: "Casquette",
+    vendor: "URGEZA",
+    descriptionHtml: "<p>Casquette trucker technique pour la pêche sportive. Mesh respirant pour la gestion de l'humidité, visière large pour la protection solaire, ajustement arrière pour un fit parfait.</p>",
+    tags: "casquette, peche, mesh, respirant"
+  }) {
+    product {
+      id
+      title
+      handle
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+}

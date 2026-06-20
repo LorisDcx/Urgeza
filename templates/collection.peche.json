@@ -1,0 +1,124 @@
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": true,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Collection Pêche",
+        "heading": "Sur l'eau, toute la journée.",
+        "tagline": "Protection solaire, respirabilité, coupe pensée pour le mouvement. Des pièces qui tiennent dans les embruns et le soleil.",
+        "copy": "Casquettes mesh, couches UPF 50+, vêtements techniques pensés pour les sorties pêche sportive et les longues heures sur l'eau.",
+        "fishing_label": "Voir les produits",
+        "fishing_link": "#product-grid",
+        "construction_label": "Voir terrain",
+        "construction_link": "/collections/construction",
+        "image_alt": "Pêcheur en mer portant des vêtements techniques URGEZA avec protection solaire"
+      }
+    },
+    "guide": {
+      "type": "urgeza-collection-guide",
+      "blocks": {
+        "peche": {
+          "type": "link",
+          "settings": {
+            "label": "Pêche",
+            "meta": "UPF 50+ / eau",
+            "link": "/collections/peche"
+          }
+        },
+        "terrain": {
+          "type": "link",
+          "settings": {
+            "label": "Terrain",
+            "meta": "twill / robuste",
+            "link": "/collections/construction"
+          }
+        },
+        "caps": {
+          "type": "link",
+          "settings": {
+            "label": "Caps",
+            "meta": "snapback / trucker",
+            "link": "/collections/all"
+          }
+        }
+      },
+      "block_order": [
+        "peche",
+        "terrain",
+        "caps"
+      ],
+      "settings": {
+        "eyebrow": "Explorer",
+        "heading": "Par univers.",
+        "copy": "Filtrez par usage : pêche sportive, travail terrain, ou quotidien."
+      }
+    },
+    "features": {
+      "type": "urgeza-features",
+      "blocks": {
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "title": "UPF 50+",
+            "text": "Protection solaire maximale pour les longues expositions sur l'eau, avec des tissus respirants."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "title": "Séchage rapide",
+            "text": "Matières techniques qui sèchent vite après les embruns et les projections d'eau."
+          }
+        },
+        "feature_3": {
+          "type": "feature",
+          "settings": {
+            "title": "Mobilité",
+            "text": "Coupes pensées pour lancer, mouliner et bouger sans restriction sur le bateau."
+          }
+        }
+      },
+      "block_order": [
+        "feature_1",
+        "feature_2",
+        "feature_3"
+      ],
+      "settings": {
+        "eyebrow": "Spécifications pêche",
+        "heading": "Conçu pour l'eau.",
+        "copy": "Chaque détail est pensé pour les conditions réelles de pêche sportive."
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 12,
+        "columns_desktop": 4,
+        "image_ratio": "square",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_filtering": true,
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "padding_top": 24,
+        "padding_bottom": 56
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "hero",
+    "guide",
+    "features",
+    "product-grid"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "sections": {
+    "hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Histoire",
+        "heading": "Le constat",
+        "tagline": "Pêcheurs et travailleurs terrain attendent la même chose de leurs vêtements.",
+        "copy": "Un constat simple qui a tout déclenché : deux univers différents, une même exigence. Protection, durabilité, confort.",
+        "fishing_label": "Retour à l'histoire",
+        "fishing_link": "/pages/notre-histoire",
+        "construction_label": "Voir la collection",
+        "construction_link": "/collections/all",
+        "image_alt": "Le constat URGEZA : pêcheurs et travailleurs terrain"
+      }
+    },
+    "content": {
+      "type": "urgeza-rich-content",
+      "settings": {
+        "content": "<h2>Le constat de départ</h2><p>Tout a commencé par une observation simple : les pêcheurs sportifs et les travailleurs terrain vivent des réalités très différentes, mais ils attendent la même chose de leurs vêtements.</p><h2>Deux univers, une exigence</h2><p>Sur l'eau, le soleil brûle, le vent fouette, l'eau salée agresse. Sur le chantier, la poussière colle, le béton raye, les outils frottent. Pourtant, dans les deux cas, les exigences sont identiques : protection, durabilité, confort.</p><h2>La réponse URGEZA</h2><p>Plutôt que de créer deux gammes séparées, nous avons choisi de développer un vestiaire unique qui répond aux besoins des deux univers. Des matières techniques, des coupes pensées pour le mouvement, une palette de couleurs qui s'intègre au quotidien.</p>",
+        "show_sidebar": true,
+        "sidebar_title": "En résumé",
+        "sidebar_content": "<p>2024 : Le constat initial</p><p>Deux univers, une même exigence en matière de vêtements techniques.</p>",
+        "show_cta": true,
+        "cta_label": "Voir la collection",
+        "cta_link": "/collections/all"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "content"
+  ]
+}

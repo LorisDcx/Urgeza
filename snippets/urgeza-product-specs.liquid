@@ -1,0 +1,65 @@
+{%- liquid
+  assign usage = product.metafields.custom.usage.value
+  assign protection = product.metafields.custom.protection.value
+  assign saison = product.metafields.custom.saison.value
+  assign matiere = product.metafields.custom.matiere.value
+  assign fit = product.metafields.custom.fit.value
+
+  assign has_specs = false
+  if usage != blank or protection != blank or saison != blank or matiere != blank or fit != blank
+    assign has_specs = true
+  endif
+
+  assign usage_display = usage
+  if product.metafields.custom.usage.type contains 'list.'
+    assign usage_display = usage | join: ' / '
+  endif
+
+  assign protection_display = protection
+  if product.metafields.custom.protection.type contains 'list.'
+    assign protection_display = protection | join: ' / '
+  endif
+
+  assign fit_display = fit
+  if product.metafields.custom.fit.type contains 'list.'
+    assign fit_display = fit | join: ' / '
+  endif
+-%}
+
+{%- if has_specs -%}
+  <div class="urgeza-product-specs quick-add-hidden" aria-label="Specifications techniques">
+    <p class="urgeza-product-specs__eyebrow">{{ 'urgeza.specs.title' | t }}</p>
+    <dl class="urgeza-product-specs__grid">
+      {%- if usage != blank -%}
+        <div class="urgeza-product-specs__item">
+          <dt>{{ 'urgeza.specs.usage' | t }}</dt>
+          <dd>{{ usage_display | escape }}</dd>
+        </div>
+      {%- endif -%}
+      {%- if protection != blank -%}
+        <div class="urgeza-product-specs__item">
+          <dt>{{ 'urgeza.specs.protection' | t }}</dt>
+          <dd>{{ protection_display | escape }}</dd>
+        </div>
+      {%- endif -%}
+      {%- if saison != blank -%}
+        <div class="urgeza-product-specs__item">
+          <dt>{{ 'urgeza.specs.saison' | t }}</dt>
+          <dd>{{ saison | escape }}</dd>
+        </div>
+      {%- endif -%}
+      {%- if matiere != blank -%}
+        <div class="urgeza-product-specs__item">
+          <dt>{{ 'urgeza.specs.matiere' | t }}</dt>
+          <dd>{{ matiere | escape }}</dd>
+        </div>
+      {%- endif -%}
+      {%- if fit != blank -%}
+        <div class="urgeza-product-specs__item">
+          <dt>{{ 'urgeza.specs.fit' | t }}</dt>
+          <dd>{{ fit_display | escape }}</dd>
+        </div>
+      {%- endif -%}
+    </dl>
+  </div>
+{%- endif -%}

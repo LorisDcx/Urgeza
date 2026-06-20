@@ -1,0 +1,29 @@
+{
+  "sections": {
+    "hero": {
+      "type": "urgeza-hero",
+      "settings": {
+        "eyebrow": "Technologie",
+        "heading": "UPF 50+",
+        "tagline": "Protection solaire certifiée pour les longues expositions.",
+        "copy": "Tissus testés selon standards australiens/néo-zélandais, bloquant 98%+ des rayons UV. La protection solaire n'est pas une option quand on passe des heures dehors.",
+        "fishing_label": "Retour aux technologies",
+        "fishing_link": "/pages/technologie",
+        "construction_label": "Voir la collection",
+        "construction_link": "/collections/all",
+        "image_alt": "Protection UPF 50+ URGEZA : tissus techniques anti-UV"
+      }
+    },
+    "content": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "content"
+  ]
+}
