@@ -1,0 +1,34 @@
+# URGEZA Shopify - Windsurf Rules
+
+## Contexte
+Tu travailles sur la boutique Shopify d'URGEZA, une marque de vêtements techniques pour la pêche et la construction.
+Double audience : pêcheurs sportifs et travailleurs terrain.
+
+## Stack
+- Shopify Liquid, thème basé sur Dawn 15+
+- CSS custom avec tokens URGEZA dans `theme/assets/urgeza.css`
+- Sections Liquid custom préfixées `urgeza-`
+
+## Design Tokens
+- Pétrole : `#143B42`
+- Sable : `#F4EADB`
+- Crème : `#FFF8EF`
+- Orange doux : `#C96F3D`
+- Brun pâle : `#C7A77F`
+- Gris acier doux : `#60757A`
+- Display : Bebas Neue
+- Body : DM Sans
+- Specs : JetBrains Mono
+
+## Conventions
+- Nommer les sections Liquid avec le préfixe `urgeza-`
+- Utiliser les metafields produits pour les specs techniques : usage, protection, saison, matière, fit
+- Mobile-first, performance > effets
+- Utiliser `image_url` avec widths adaptatifs sur les images produits Shopify
+- Lazy loading sur toutes les images hors hero
+
+## Priorités
+1. Performance mobile
+2. Accessibilité WCAG AA
+3. SEO produit et JSON-LD
+4. Expérience d'achat mobile fluide

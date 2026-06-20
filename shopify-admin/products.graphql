@@ -1,0 +1,141 @@
+mutation UrgezaProducts {
+  truckerCap: productCreate(product: {
+    title: "URGEZA Trucker Cap",
+    handle: "urgeza-trucker-cap",
+    vendor: "URGEZA",
+    productType: "Caps",
+    tags: ["peche", "caps", "saison-2026-2027"],
+    status: ACTIVE,
+    descriptionHtml: "<p>Casquette trucker respirante avec logo UR brode, pensee pour les sorties peche, la route et les longues journees dehors.</p>",
+    metafields: [
+      { namespace: "custom", key: "usage", type: "list.single_line_text_field", value: "[\"fishing\"]" },
+      { namespace: "custom", key: "protection", type: "list.single_line_text_field", value: "[\"UPF50+\"]" },
+      { namespace: "custom", key: "saison", type: "single_line_text_field", value: "2026-2027" },
+      { namespace: "custom", key: "matiere", type: "single_line_text_field", value: "Twill coton / mesh polyester" },
+      { namespace: "custom", key: "fit", type: "single_line_text_field", value: "regular" }
+    ]
+  }) {
+    product {
+      id
+      title
+      handle
+      variants(first: 1) {
+        edges {
+          node {
+            id
+            title
+          }
+        }
+      }
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+
+  upfLongSleeve: productCreate(product: {
+    title: "URGEZA UPF Long Sleeve",
+    handle: "urgeza-upf-long-sleeve",
+    vendor: "URGEZA",
+    productType: "Tops",
+    tags: ["peche", "both", "saison-2026-2027"],
+    status: ACTIVE,
+    descriptionHtml: "<p>T-shirt manches longues UPF 50+ au toucher doux, coupe facile, sechage rapide et protection soleil pour les heures exposees.</p>",
+    metafields: [
+      { namespace: "custom", key: "usage", type: "list.single_line_text_field", value: "[\"fishing\",\"both\"]" },
+      { namespace: "custom", key: "protection", type: "list.single_line_text_field", value: "[\"UPF50+\"]" },
+      { namespace: "custom", key: "saison", type: "single_line_text_field", value: "2026-2027" },
+      { namespace: "custom", key: "matiere", type: "single_line_text_field", value: "Jersey technique anti-UV" },
+      { namespace: "custom", key: "fit", type: "single_line_text_field", value: "regular" }
+    ]
+  }) {
+    product {
+      id
+      title
+      handle
+      variants(first: 1) {
+        edges {
+          node {
+            id
+            title
+          }
+        }
+      }
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+
+  vintagePatchCap: productCreate(product: {
+    title: "URGEZA Vintage Patch Cap",
+    handle: "urgeza-vintage-patch-cap",
+    vendor: "URGEZA",
+    productType: "Caps",
+    tags: ["construction", "caps", "saison-2026-2027"],
+    status: ACTIVE,
+    descriptionHtml: "<p>Casquette patch vintage, twill stable et palette petrole, sable, kaki et orange doux.</p>",
+    metafields: [
+      { namespace: "custom", key: "usage", type: "list.single_line_text_field", value: "[\"construction\",\"both\"]" },
+      { namespace: "custom", key: "protection", type: "list.single_line_text_field", value: "[\"windproof\"]" },
+      { namespace: "custom", key: "saison", type: "single_line_text_field", value: "2026-2027" },
+      { namespace: "custom", key: "matiere", type: "single_line_text_field", value: "Twill coton structure" },
+      { namespace: "custom", key: "fit", type: "single_line_text_field", value: "regular" }
+    ]
+  }) {
+    product {
+      id
+      title
+      handle
+      variants(first: 1) {
+        edges {
+          node {
+            id
+            title
+          }
+        }
+      }
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+
+  terrainLayer: productCreate(product: {
+    title: "URGEZA Terrain Layer",
+    handle: "urgeza-terrain-layer",
+    vendor: "URGEZA",
+    productType: "Layers",
+    tags: ["construction", "both", "saison-2026-2027"],
+    status: ACTIVE,
+    descriptionHtml: "<p>Couche legere coupe-vent pour les changements de meteo, les trajets et les fins de journee.</p>",
+    metafields: [
+      { namespace: "custom", key: "usage", type: "list.single_line_text_field", value: "[\"construction\",\"both\"]" },
+      { namespace: "custom", key: "protection", type: "list.single_line_text_field", value: "[\"windproof\"]" },
+      { namespace: "custom", key: "saison", type: "single_line_text_field", value: "2026-2027" },
+      { namespace: "custom", key: "matiere", type: "single_line_text_field", value: "Ripstop leger deperlant" },
+      { namespace: "custom", key: "fit", type: "single_line_text_field", value: "regular" }
+    ]
+  }) {
+    product {
+      id
+      title
+      handle
+      variants(first: 1) {
+        edges {
+          node {
+            id
+            title
+          }
+        }
+      }
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+}

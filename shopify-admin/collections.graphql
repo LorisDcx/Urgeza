@@ -1,0 +1,52 @@
+mutation UrgezaCollections {
+  peche: collectionCreate(input: {
+    title: "Peche",
+    handle: "peche",
+    descriptionHtml: "<p>Casquettes, t-shirts UPF et accessoires techniques pour les sorties sur l'eau.</p>",
+    ruleSet: {
+      appliedDisjunctively: false,
+      rules: [
+        {
+          column: TAG,
+          relation: EQUALS,
+          condition: "peche"
+        }
+      ]
+    }
+  }) {
+    collection {
+      id
+      title
+      handle
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+  construction: collectionCreate(input: {
+    title: "Terrain",
+    handle: "construction",
+    descriptionHtml: "<p>Pieces workwear plus calmes : caps, tees renforces et couches legeres pour les journees dehors.</p>",
+    ruleSet: {
+      appliedDisjunctively: false,
+      rules: [
+        {
+          column: TAG,
+          relation: EQUALS,
+          condition: "construction"
+        }
+      ]
+    }
+  }) {
+    collection {
+      id
+      title
+      handle
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+}

@@ -1,11 +1,28 @@
-# OS generated files #
-######################
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Shopify local state
+.shopify/
 .shopify
-.shopify-dev.*.log
+**/.shopify/
+
+# Development output
+*.log
+*.err.log
+tmp/
+temp/
+
+# Dependencies and generated files
+node_modules/
+.cache/
+dist/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+

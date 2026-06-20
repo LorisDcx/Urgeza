@@ -1,0 +1,53 @@
+mutation UrgezaPages {
+  story: pageCreate(page: {
+    title: "Notre histoire",
+    handle: "notre-histoire",
+    body: "<p>URGEZA melange peche, terrain et vestiaire technique dans une direction plus calme : petrole, sable, orange doux, matieres utiles et coupes faciles.</p>",
+    isPublished: true,
+    templateSuffix: "notre-histoire"
+  }) {
+    page {
+      id
+      title
+      handle
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+  technology: pageCreate(page: {
+    title: "Technologie",
+    handle: "technologie",
+    body: "<p>Les matieres URGEZA sont structurees autour de specs simples : usage, protection, saison, matiere et fit.</p>",
+    isPublished: true,
+    templateSuffix: "technologie"
+  }) {
+    page {
+      id
+      title
+      handle
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+  contact: pageCreate(page: {
+    title: "Contact",
+    handle: "contact",
+    body: "<p>Pour toute question sur URGEZA, les tailles, les drops ou les collaborations terrain.</p>",
+    isPublished: true,
+    templateSuffix: "contact"
+  }) {
+    page {
+      id
+      title
+      handle
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+}

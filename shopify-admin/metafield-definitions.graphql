@@ -1,0 +1,112 @@
+mutation UrgezaMetafieldDefinitions {
+  usage: metafieldDefinitionCreate(definition: {
+    name: "Usage",
+    namespace: "custom",
+    key: "usage",
+    description: "Primary product usage: fishing, construction, or both.",
+    type: "list.single_line_text_field",
+    ownerType: PRODUCT
+  }) {
+    createdDefinition {
+      id
+      key
+      namespace
+      type {
+        name
+      }
+    }
+    userErrors {
+      field
+      message
+      code
+    }
+  }
+  protection: metafieldDefinitionCreate(definition: {
+    name: "Protection",
+    namespace: "custom",
+    key: "protection",
+    description: "Technical protections such as UPF50+, waterproof, or windproof.",
+    type: "list.single_line_text_field",
+    ownerType: PRODUCT
+  }) {
+    createdDefinition {
+      id
+      key
+      namespace
+      type {
+        name
+      }
+    }
+    userErrors {
+      field
+      message
+      code
+    }
+  }
+  saison: metafieldDefinitionCreate(definition: {
+    name: "Saison",
+    namespace: "custom",
+    key: "saison",
+    description: "Season or drop period.",
+    type: "single_line_text_field",
+    ownerType: PRODUCT
+  }) {
+    createdDefinition {
+      id
+      key
+      namespace
+      type {
+        name
+      }
+    }
+    userErrors {
+      field
+      message
+      code
+    }
+  }
+  matiere: metafieldDefinitionCreate(definition: {
+    name: "Matiere",
+    namespace: "custom",
+    key: "matiere",
+    description: "Main material or fabric composition.",
+    type: "single_line_text_field",
+    ownerType: PRODUCT
+  }) {
+    createdDefinition {
+      id
+      key
+      namespace
+      type {
+        name
+      }
+    }
+    userErrors {
+      field
+      message
+      code
+    }
+  }
+  fit: metafieldDefinitionCreate(definition: {
+    name: "Fit",
+    namespace: "custom",
+    key: "fit",
+    description: "Fit family: regular, slim, or oversize.",
+    type: "single_line_text_field",
+    ownerType: PRODUCT
+  }) {
+    createdDefinition {
+      id
+      key
+      namespace
+      type {
+        name
+      }
+    }
+    userErrors {
+      field
+      message
+      code
+    }
+  }
+}
